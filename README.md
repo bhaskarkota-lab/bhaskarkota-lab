@@ -54,7 +54,7 @@ analytics.
 
 **Currently building:**
 <!-- ACTIVITY:START -->
-**[innodata-click-task-factory](https://github.com/bhaskarkota-lab/innodata-click-task-factory)** — Five-task automated Coding Task Factory for Innodata AI Hackathon Track 1 _(updated 2026-12-03)_
+**[bhaskarkota-lab](https://github.com/bhaskarkota-lab/bhaskarkota-lab)** — No description yet _(updated 2026-12-03)_
 <!-- ACTIVITY:END -->
 
 <br>

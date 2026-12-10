@@ -54,7 +54,7 @@ analytics.
 
 **Currently building:**
 <!-- ACTIVITY:START -->
-**[UniversalTradingAI](https://github.com/bhaskarkota-lab/UniversalTradingAI)** — No description yet _(updated 2026-12-09)_
+**[bhaskarkota-lab](https://github.com/bhaskarkota-lab/bhaskarkota-lab)** — No description yet _(updated 2026-12-09)_
 <!-- ACTIVITY:END -->
 
 <br>
